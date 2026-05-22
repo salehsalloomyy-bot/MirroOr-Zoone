@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="ar" dir="rtl">
+<head>
+    <title>Mirror Zone | The Ultimate Mirror Experience</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Mirror Zone - شركة متخصصة في تصميم وتصنيع متاهات المرايا التي تجمع بين المتعة والتحدي والتجربة البصرية الفريدة.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Mirror Zone">
+    <meta name="application-name" content="Mirror Zone">
+    <meta name="theme-color" content="#5BE0E5">
+    <!-- Google Fonts: Tajawal -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="canonical" href="https://mirrorzone.com/">
+    <link rel="icon" type="image/svg+xml" href="imgs/logo.svg">
+    <link rel="shortcut icon" href="imgs/logo.svg">
+    <link rel="apple-touch-icon" href="imgs/logo.svg">
+    <meta property="og:site_name" content="Mirror Zone">
+    <meta property="og:title" content="Mirror Zone | The Ultimate Mirror Experience">
+    <meta property="og:description" content="Mirror Zone - شركة متخصصة في تصميم وتصنيع متاهات المرايا التي تجمع بين المتعة والتحدي والتجربة البصرية الفريدة.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mirrorzone.com/">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mirror Zone | The Ultimate Mirror Experience">
+    <meta name="twitter:description" content="Mirror Zone - شركة متخصصة في تصميم وتصنيع متاهات المرايا التي تجمع بين المتعة والتحدي والتجربة البصرية الفريدة.">
+    <script>
+        (function () {
+            try {
+                var savedTheme = localStorage.getItem('theme-mode');
+                if (savedTheme !== 'dark') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch (e) {
+                document.documentElement.classList.add('light-mode');
+            }
+        })();
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZJHTZ13FB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WZJHTZ13FB');
+      window.trackEvent = function(eventName, params) {
+          if (params) { gtag('event', eventName, params); }
+          else { gtag('event', eventName); }
+      }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        :root { 
+            color-scheme: dark; 
+            font-family: 'Tajawal', sans-serif;
+        }
+        html.light-mode { color-scheme: light; }
+        .bg-card { background: color-mix(in srgb, var(--color-secondary) 37%, transparent); }
+        .theme-toggle-btn { border: 1px solid color-mix(in srgb, var(--color-secondary) 45%, transparent); border-radius: 9999px; padding: 0.45rem 0.9rem; color: #ffffff; font-size: 0.9rem; line-height: 1; transition: all 0.25s ease; background: color-mix(in srgb, var(--color-secondary) 8%, transparent); }
+        .theme-toggle-btn:hover { background: rgba(91, 224, 229, 0.18); color: #ffffff; }
+        .top-right-primary-glare { position: absolute; top: 0; right: 0; width: min(92vw, 880px); height: min(92vw, 880px); pointer-events: none; z-index: 0; background: radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--color-secondary) 52%, transparent) 0%, color-mix(in srgb, var(--color-secondary) 26%, transparent) 34%, color-mix(in srgb, var(--color-secondary) 12%, transparent) 52%, transparent 74%); filter: blur(10px); }
+        .bottom-left-primary-glare { position: absolute; bottom: 0; left: 0; width: min(92vw, 1180px); height: min(92vw, 1180px); pointer-events: none; z-index: 0; background: radial-gradient(circle at 0% 100%, color-mix(in srgb, var(--color-secondary) 52%, transparent) 0%, color-mix(in srgb, var(--color-secondary) 26%, transparent) 34%, color-mix(in srgb, var(--color-secondary) 12%, transparent) 52%, transparent 74%); filter: blur(8px); }
+        select option { background-color: #1f2937; color: #e5e7eb; padding: 12px; font-size: 1.125rem; }
+        select option:checked, select option:hover { background-color: #374151; color: #ffffff; }
+        .navbar-scrolled { background-color: rgba(0, 0, 0, 0.9); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25); backdrop-filter: blur(8px); }
+        @media (max-width: 767px) {
+            #main-navbar { margin-top: 0; top: 0; padding-top: 0.4rem; }
+            #main-navbar > div { min-height: 72px; }
+            #main-navbar .site-logo {
+                position: static;
+                transform: none;
+                height: 56px;
+            }
+            #main-navbar #navbar-default {
+                margin-top: 0.5rem;
+                border-radius: 14px;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                background: rgba(12, 12, 22, 0.96);
+                backdrop-filter: blur(10px);
+            }
+            #main-navbar #navbar-default ul { margin-top: 0; }
+            #main-navbar #navbar-default a,
+            #main-navbar #navbar-default button { font-size: 1rem; line-height: 1.5; }
+            #main-navbar #mobile-menu-button { margin-inline-start: auto; }
+        }
+        html.light-mode body { background: linear-gradient(180deg, #F4F9F6 0%, #eef7fb 50%, #f5fbff 100%) !important; color: #0f172a !important; }
+        html.light-mode .top-right-primary-glare { width: min(44vw, 700px); height: min(105vh, 980px); background: linear-gradient(270deg, rgba(91,224,229,0.30) 0%, rgba(91,224,229,0.18) 24%, rgba(91,224,229,0.08) 48%, rgba(91,224,229,0) 78%), linear-gradient(195deg, rgba(164,183,201,0.18) 0%, rgba(164,183,201,0.08) 36%, rgba(164,183,201,0) 72%); opacity: 0.72; filter: blur(22px); mix-blend-mode: multiply; }
+        html.light-mode .bottom-left-primary-glare { width: min(40vw, 640px); height: min(100vh, 920px); background: linear-gradient(90deg, rgba(91,224,229,0.18) 0%, rgba(91,224,229,0.11) 30%, rgba(91,224,229,0.05) 52%, rgba(91,224,229,0) 80%), linear-gradient(345deg, rgba(164,183,201,0.10) 0%, rgba(164,183,201,0.05) 40%, rgba(164,183,201,0) 74%); opacity: 0.56; filter: blur(24px); mix-blend-mode: multiply; }
+        html.light-mode #main-navbar { color: #0f172a; }
+        html.light-mode #main-navbar .text-white, html.light-mode #main-navbar a, html.light-mode #main-navbar button { color: #0f172a !important; }
+        html.light-mode #main-navbar .theme-toggle-btn { border-color: rgba(15, 23, 42, 0.28); background: rgba(15, 23, 42, 0.06); }
+        html.light-mode #main-navbar .theme-toggle-btn:hover { background: rgba(15, 23, 42, 0.12); }
+        html.light-mode #navbar-default { background: rgba(255, 255, 255, 0.85) !important; border: 1px solid rgba(15, 23, 42, 0.08); backdrop-filter: blur(10px); }
+        html.light-mode .navbar-scrolled { background-color: rgba(255, 255, 255, 0.9); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12); }
+        html.light-mode .text-white { color: #0f172a !important; }
+        html.light-mode .text-gray-100, html.light-mode .text-gray-200, html.light-mode .text-gray-300, html.light-mode .text-gray-400 { color: #334155 !important; }
+        html.light-mode .text-white\/50, html.light-mode .text-white\/70, html.light-mode .text-white\/80 { color: #475569 !important; }
+        html.light-mode .border-white\/15, html.light-mode .border-white\/20, html.light-mode .border-white\/55 { border-color: rgba(15, 23, 42, 0.2) !important; }
+        html.light-mode a[style*="linear-gradient"].text-white, html.light-mode button[style*="linear-gradient"].text-white, html.light-mode .service-btn { color: #ffffff !important; }
+        html.light-mode footer { border-top-color: rgba(15, 23, 42, 0.12) !important; background: rgba(255, 255, 255, 0.55); }
+        html.light-mode hr { border-color: rgba(15, 23, 42, 0.14) !important; }
+        html.light-mode .bg-card { background: rgba(148, 216, 221, 0.22); }
+        html.light-mode input, html.light-mode textarea, html.light-mode select { color: #0f172a !important; border-color: rgba(15, 23, 42, 0.2) !important; }
+        .site-logo { transition: filter 0.3s ease; }
+        html.light-mode .site-logo { filter: invert(1); }
+        html[dir="ltr"] .header { text-align: left; }
+        html[dir="ltr"] .header .text-right { text-align: left !important; }
+        html[dir="ltr"] .header .justify-right { justify-content: flex-start !important; }
+        html[dir="ltr"] .mision-vison-text { direction: ltr; }
+        html[dir="ltr"] .hero-arrow { transform: rotate(0deg); }
+        html[dir="rtl"] .hero-arrow { transform: rotate(180deg); }
+    </style>
+
+    <style>
+        .animate-on-scroll { opacity: 0; transition: opacity 0.6s ease-out, transform 0.6s ease-out; will-change: opacity, transform; }
+        .fade-in-up { transform: translateY(30px); }
+        .fade-in-left { transform: translateX(-40px); }
+        .fade-in-right { transform: translateX(40px); }
+        .fade-in-zoom { transform: scale(0.9); }
+        .is-visible { opacity: 1; transform: none; }
+        .stagger-delay-1 { transition-delay: 100ms; }
+        .stagger-delay-2 { transition-delay: 200ms; }
+        .stagger-delay-3 { transition-delay: 300ms; }
+        @keyframes pulse-star { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+        .star-pulse { display: inline-block; animation: pulse-star 2s infinite ease-in-out; }
+        .hover-lift { transition: transform 0.3s ease-out, box-shadow 0.3s ease-out; }
+        .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .team-card-hover { transition: transform 0.3s ease-out, box-shadow 0.3s ease-out, opacity 0.3s ease-out; }
+        .team-card-hover:hover { box-shadow: 0 10px 20px rgba(91, 224, 229, 0.2); }
+        .duration-block input[type="radio"] { position: absolute; opacity: 0; width: 0; height: 0; }
+        .duration-block input[type="radio"]:checked + .duration-block-inner { border-color: rgba(91, 224, 229, 1); background: linear-gradient(140deg, rgba(139, 82, 252, 0.3) 0%, rgba(91, 224, 229, 0.3) 100%); box-shadow: 0 0 15px rgba(91, 224, 229, 0.3); }
+        .duration-block input[type="radio"]:checked + .duration-block-inner .duration-value { background: linear-gradient(140deg, rgba(139, 82, 252, 1) 0%, rgba(91, 224, 229, 1) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .duration-block-inner { min-width: 80px; }
+        .glare { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; opacity: 0.95; background: radial-gradient(circle at 15% 20%, rgba(32, 49, 65, 0.3) 0%, rgba(32, 49, 65, 0) 45%), radial-gradient(circle at 80% 15%, rgba(32, 49, 65, 0.24) 0%, rgba(32, 49, 65, 0) 50%), linear-gradient(180deg, rgba(32, 49, 65, 0.1) 0%, rgba(32, 49, 65, 0) 60%); }
+        .primary-glow { position: absolute; border-radius: 9999px; background: radial-gradient(circle at center, rgba(32, 49, 65, 0.95) 0%, rgba(32, 49, 65, 0.52) 32%, rgba(32, 49, 65, 0) 72%); filter: blur(85px); mix-blend-mode: screen; animation: primary-glow-float 10s ease-in-out infinite alternate; }
+        .primary-glow--one { width: 620px; height: 620px; top: -200px; right: -130px; }
+        .primary-glow--two { width: 760px; height: 760px; left: -280px; top: 30%; animation-delay: 1.5s; }
+        .primary-glow--three { width: 560px; height: 560px; right: 8%; bottom: -220px; animation-delay: 3s; }
+        .primary-glow--core { width: 420px; height: 420px; right: 30%; top: 45%; opacity: 0.8; filter: blur(60px); animation-delay: 2.2s; }
+        .primary-glow-sheen { position: absolute; inset: 0; background: radial-gradient(circle at 55% 40%, rgba(32, 49, 65, 0.24) 0%, rgba(32, 49, 65, 0) 35%), radial-gradient(circle at 45% 85%, rgba(32, 49, 65, 0.18) 0%, rgba(32, 49, 65, 0) 40%); filter: blur(22px); animation: sheen-drift 14s ease-in-out infinite alternate; }
+        @keyframes primary-glow-float { 0% { transform: translate3d(0, 0, 0) scale(1); } 100% { transform: translate3d(24px, -28px, 0) scale(1.12); } }
+        @keyframes sheen-drift { 0% { transform: translate3d(-8px, 0, 0); } 100% { transform: translate3d(12px, -12px, 0); } }
+        @media (prefers-reduced-motion: reduce) { .primary-glow, .primary-glow-sheen { animation: none; } }
+        @media (min-width: 640px) { .duration-block-inner { min-width: 100px; } }
+        .mirror-card { border: 2px solid rgba(255,255,255,0.55); background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; padding: 3rem 2rem; min-height: 500px; transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease; }
+        .mirror-card:hover { transform: translateY(-6px); border-color: #fff; box-shadow: 0 20px 40px rgba(0,0,0,0.3), 0 0 25px rgba(91,224,229,0.1); }
+        .mirror-card.mirror-card--featured { border-color: rgba(91,224,229,0.5); background: linear-gradient(180deg, rgba(32,49,65,0.12) 0%, rgba(91,224,229,0.04) 100%); }
+        .mirror-card.mirror-card--featured:hover { border-color: rgba(91,224,229,0.8); box-shadow: 0 25px 50px rgba(0,0,0,0.35), 0 0 35px rgba(91,224,229,0.15); }
+        @media (min-width: 768px) { .mirror-card.mirror-card--featured { min-height: 580px; padding: 3.5rem 2.5rem; transform: scale(1.05); } .mirror-card.mirror-card--featured:hover { transform: scale(1.05) translateY(-6px); } }
+        .mirror-card-icon { width: 56px; height: 56px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; }
+        .mirror-card--featured .mirror-card-icon { width: 68px; height: 68px; border-color: rgba(91,224,229,0.3); }
+        .mirror-card-body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .service-btn { display: inline-block; padding: 12px 32px; border-radius: 8px; font-weight: 700; font-size: 1rem; color: #fff; background: linear-gradient(140deg, #203141 0%, rgba(91,224,229,1) 100%); transition: all 0.35s ease; border: none; margin-top: auto; }
+        .service-btn:hover { box-shadow: 0 0 24px rgba(91,224,229,0.3); transform: translateY(-2px); }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; align-items: center; }
+        @media (max-width: 767px) { .services-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; gap: 16px; scrollbar-width: none; padding: 0 10% 1rem; } .services-grid::-webkit-scrollbar { display: none; } .services-grid > .mirror-card { flex: 0 0 78%; scroll-snap-align: center; min-height: 440px; } }
+        .services-dots { display: flex; justify-content: center; gap: 10px; margin-top: 1.5rem; }
+        @media (min-width: 768px) { .services-dots { display: none; } }
+        .services-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.15); cursor: pointer; transition: all 0.3s ease; }
+        .services-dot.active { background: #5BE0E5; box-shadow: 0 0 10px rgba(91,224,229,0.4); transform: scale(1.25); }
+        html.light-mode .text-\[\#A4B7C9\] { color: #0f4a5a !important; }
+        html.light-mode .text-\[\#E6EFF7\] { color: #334155 !important; }
+        html.light-mode .About-Us .rounded-2xl, html.light-mode .group.relative.rounded-2xl { background: linear-gradient(150deg, rgba(255, 255, 255, 0.92) 0%, rgba(224, 245, 248, 0.78) 100%) !important; border-color: rgba(15, 23, 42, 0.12) !important; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08); }
+        html.light-mode .mirror-card { border-color: rgba(15, 23, 42, 0.22); background: rgba(255, 255, 255, 0.72); box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08); }
+        html.light-mode .mirror-card:hover { border-color: rgba(15, 23, 42, 0.34); box-shadow: 0 16px 34px rgba(15, 23, 42, 0.12), 0 0 24px rgba(91, 224, 229, 0.2); }
+        html.light-mode .mirror-card.mirror-card--featured { background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(225, 247, 249, 0.8) 100%); border-color: rgba(91, 224, 229, 0.52); }
+        html.light-mode .services-dot { background: rgba(15, 23, 42, 0.18); border-color: rgba(15, 23, 42, 0.2); }
+        html.light-mode .service-btn { color: #ffffff !important; }
+        html.light-mode .mirror-card-icon { border-color: rgba(15, 23, 42, 0.22); background: rgba(255, 255, 255, 0.72); }
+    </style>
+
+    <script type="application/ld+json">
+        { "@context": "https://schema.org", "@type": "Organization", "name": "Mirror Zone", "url": "https://mirrorzone.com/", "logo": "https://mirrorzone.com/imgs/logo.svg", "description": "Mirror Zone - شركة متخصصة في تصميم وتصنيع متاهات المرايا التي تجمع بين المتعة والتحدي والتجربة البصرية الفريدة." }
+    </script>
+    <script type="application/ld+json">
+        { "@context": "https://schema.org", "@type": "WebSite", "name": "Mirror Zone", "url": "https://mirrorzone.com/" }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>emailjs.init("OTWsqM2aBs8UnVzgr");</script>
+
+</head>
+
+<body class="relative bg-bg-dark bg-stone-800 text-gray-800">
+
+<div class="top-right-primary-glare" aria-hidden="true"></div>
+<div class="bottom-left-primary-glare" aria-hidden="true"></div>
+
+<div class="container relative z-10 mx-auto overflow-hidden">
+
+    <nav id="main-navbar" class="sticky mt-5 top-0 z-50 bg-transparent transition-colors duration-300" dir="rtl">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 relative">
+            <a href="#home" class="flex items-center self-center" aria-label="Mirror Zone">
+                <img src="imgs/logo.svg" alt="Mirror Zone Logo" class="site-logo h-[100px] w-auto object-contain absolute top-1/2 -translate-y-1/2">
+            </a>
+            <button id="mobile-menu-button" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+                </svg>
+            </button>
+            <div class="hidden md:block w-full md:w-auto absolute md:relative top-full start-0 md:top-auto md:start-auto bg-[#0f0f1b] md:bg-transparent shadow-xl md:shadow-none transition-all duration-300" id="navbar-default">
+                <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 rounded-lg md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0">
+                    <li><a href="#home" class="block py-2 px-3 text-white rounded md:bg-transparent md:p-0 hover:text-secondary transition-colors" aria-current="page" data-key="nav_home">الرئيسية</a></li>
+                    <li><a href="#highlights" class="block py-2 px-3 text-white rounded md:p-0 hover:text-secondary transition-colors" data-key="nav_highlights">المميزات</a></li>
+                    <li><a href="#records" class="block py-2 px-3 text-white rounded md:p-0 hover:text-secondary transition-colors" data-key="nav_records">الخدمات</a></li>
+                    <li><a href="#team" class="block py-2 px-3 text-white rounded md:p-0 hover:text-secondary transition-colors" data-key="nav_team">من نحن</a></li>
+                    <li><a href="contact.html" class="block py-2 px-3 text-white rounded md:p-0 hover:text-secondary transition-colors" style="color: #5BE0E5;" data-key="nav_contact">تواصل معنا</a></li>
+                    <li><button id="lang-toggle" class="theme-toggle-btn" type="button" aria-label="تبديل اللغة">EN</button></li>
+                    <li><button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="تبديل الوضع">☀ فاتح</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════ PAGE CONTENT ═══════════ -->
+
+    <div class="relative z-10">
+
+        <section id="home" class="header min-h-screen flex items-center text-white">
+            <div class="grid max-w-screen-xl px-4 py-8 mx-auto lg:gap-8 xl:gap-0 lg:py-16 lg:grid-cols-12 text-right lg:text-right">
+                <div class="text-right place-self-center lg:col-span-7 lg:w-[75%]">
+                    <h1 class="mb-2 text-4xl sm:text-4xl md:text-6xl xl:text-7xl text-right lg:text-right font-bold leading-tight animate-on-scroll fade-in-up">
+                        <span class="text-[#A4B7C9]" data-key="hero_title_1">مرحبًا بكم في</span><br>
+                        <span class="text-[#A4B7C9]" data-key="hero_title_2">Mirror Zone</span>
+                    </h1>
+                    <p class="max-w-2xl mb-6 lg:mb-8 text-base sm:text-lg md:text-xl lg:text-2xl animate-on-scroll fade-in-up stagger-delay-1" data-key="hero_desc"><span class="font-bold">"Mirror Zone"</span> شركة متخصصة في تصميم وتصنيع ألعاب متاهة المرايا التي تجمع بين المتعة، التحدي، والتجربة البصرية الفريدة.</p>
+                    <div class="flex flex-wrap gap-4 justify-right animate-on-scroll fade-in-up stagger-delay-2">
+                        <a href="#contact-us-section" style="background: linear-gradient(140deg,#203141 0%, rgba(91, 224, 229, 1) 100%);" class="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-white rounded-lg hover-lift">
+                            <span data-key="hero_button">التواصل</span>
+                            <svg class="w-5 h-5 ml-3 hero-arrow transition-transform" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-8 lg:mt-0 lg:col-span-5 flex justify-center lg:justify-end animate-on-scroll fade-in-right stagger-delay-1">
+                    <img class="w-full max-w-[320px] sm:max-w-[420px] lg:max-w-full rounded-xl" src="imgs/header_image.jpeg" alt="Mirror Zone - Mirror Maze Experience">
+                </div>
+            </div>
+        </section>
+
+        <section id="highlights" class="VR-Image">
+            <div>
+                <h2 class="text-5xl md:text-6xl xl:text-7xl text-center font-bold leading-tight animate-on-scroll fade-in-up">
+                    <span class="text-[#A4B7C9]" data-key="story_title_1">مرايا تعكس</span><br>
+                    <span class="text-[#A4B7C9]" data-key="story_title_2">الاثاره و المرح</span>
+                </h2>
+            </div>
+            <div class="order-first lg:order-last lg:col-span-5 flex justify-center items-center relative w-full my-16 lg:mt-0 animate-on-scroll fade-in-zoom stagger-delay-1">
+                <img src="https://i.ibb.co/LzV1yzJM/Vector-2.png" alt="" class="absolute inset-0 w-full h-full object-contain z-0 opacity-70">
+                <img src="https://i.ibb.co/V04KVSWY/new.png" alt="Mirror Zone Experience" class="relative z-10 w-full h-auto md:w-1/2 md:h-auto">
+            </div>
+        </section>
+
+        <section id="team" class="About-Us mt-28 px-4 relative z-10 mb-36">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-5xl md:text-6xl xl:text-7xl text-center font-bold leading-tight animate-on-scroll fade-in-up">
+                    <span class="text-[#A4B7C9]" data-key="about_title">من نحن</span>
+                </h2>
+                <div class="flex justify-center mt-6 mb-14 animate-on-scroll fade-in-up stagger-delay-1">
+                    <div class="w-24 h-1 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+                </div>
+                <div class="relative rounded-2xl border border-secondary/20 p-8 md:p-12 animate-on-scroll fade-in-up stagger-delay-2 overflow-hidden" style="background: linear-gradient(160deg, rgba(32,49,65,0.25) 0%, rgba(91,224,229,0.06) 100%);">
+                    <div class="absolute -top-20 -left-20 w-60 h-60 rounded-full opacity-30 blur-3xl pointer-events-none" style="background: radial-gradient(circle, rgba(91,224,229,0.4) 0%, transparent 70%);"></div>
+                    <div class="absolute -bottom-16 -right-16 w-48 h-48 rounded-full opacity-20 blur-3xl pointer-events-none" style="background: radial-gradient(circle, rgba(139,82,252,0.4) 0%, transparent 70%);"></div>
+                    <p class="text-white text-lg md:text-2xl leading-relaxed relative z-10" data-key="about_text_1">
+                        <span class="font-bold text-[#A4B7C9]">Mirror Zone</span> شركة متخصصة في تصميم وتصنيع ألعاب متاهة المرايا التي تجمع بين المتعة، التحدي، والتجربة البصرية الفريدة.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                    <div class="group relative rounded-2xl border border-secondary/15 p-8 animate-on-scroll fade-in-left stagger-delay-1 overflow-hidden hover-lift cursor-default" style="background: linear-gradient(140deg, rgba(32,49,65,0.2) 0%, rgba(15,16,17,0.8) 100%);">
+                        <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-secondary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center" style="background: linear-gradient(140deg, rgba(32,49,65,0.8) 0%, rgba(91,224,229,0.3) 100%);">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                            </div>
+                            <h3 class="text-xl md:text-2xl font-bold text-[#A4B7C9]" data-key="about_card_title_1">تجربة بصرية فريدة</h3>
+                        </div>
+                        <p class="text-[#E6EFF7] text-base md:text-lg leading-relaxed" data-key="about_text_2">نحوّل المساحات العادية إلى مغامرات مليئة بالانعكاسات والخدع البصرية والمسارات المتشابكة التي تمنح الزوار تجربة استثنائية لا تُنسى. متاهات المرايا التي نصنعها مصممة بعناية لتوفر تجربة ترفيهية آمنة وممتعة تناسب جميع الأعمار.</p>
+                    </div>
+                    <div class="group relative rounded-2xl border border-secondary/15 p-8 animate-on-scroll fade-in-right stagger-delay-1 overflow-hidden hover-lift cursor-default" style="background: linear-gradient(140deg, rgba(32,49,65,0.2) 0%, rgba(15,16,17,0.8) 100%);">
+                        <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-secondary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center" style="background: linear-gradient(140deg, rgba(32,49,65,0.8) 0%, rgba(91,224,229,0.3) 100%);">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <h3 class="text-xl md:text-2xl font-bold text-[#A4B7C9]" data-key="about_card_title_2">شراكات متنوعة</h3>
+                        </div>
+                        <p class="text-[#E6EFF7] text-base md:text-lg leading-relaxed" data-key="about_text_3">نعمل مع المراكز الترفيهية، المولات، مدن الألعاب، والفعاليات المختلفة لإنشاء تجارب ترفيهية مميزة تجذب الزوار وتمنحهم لحظات من المرح والتحدي.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="Vision-Mision my-[250px]">
+            <h2 class="text-5xl lg:text-6xl xl:text-7xl text-center font-bold leading-tight animate-on-scroll fade-in-up">
+                <span class="text-[#A4B7C9]" data-key="vm_title_1">الرسالة الرؤية</span><br>
+                <span class="text-[#A4B7C9]"></span>
+            </h2>
+            <div class="mision-vison-text lg:flex lg:flex-row lg:items-stretch lg:justify-center lg:space-x-10 mt-10">
+                <div class="Vision mt-10 p-5 text-center lg:mt-0 lg:p-0 lg:flex-1 animate-on-scroll fade-in-left stagger-delay-1">
+                    <h3 class="text-3xl lg:text-4xl xl:text-6xl font-bold leading-tight pb-6 text-[#A4B7C9]" data-key="vm_vision_title">الرؤية</h3>
+                    <p class="text-gray-100 text-xl pt-4 lg:text-3xl lg:text-1xl lg:pt-0" data-key="vm_vision_desc">أن نكون من الشركات الرائدة في ابتكار وتصنيع تجارب ترفيهية مبتكرة في مجال متاهات المرايا.</p>
+                </div>
+                <div class="line overflow-hidden mx-10 py-5 lg:flex-1 lg:py-0 lg:mr-0 lg:mx-0 flex justify-center items-center animate-on-scroll fade-in-zoom stagger-delay-2">
+                    <div class="w-full h-2 bg-gradient-to-r from-[#203141] via-[#5BE0E5] to-transparent lg:h-full lg:w-5 md:bg-gradient-to-b lg:from-primary lg:via-secondary lg:to-transparent"></div>
+                </div>
+                <div class="Mision p-5 lg:p-0 text-center lg:flex-1 animate-on-scroll fade-in-right stagger-delay-1">
+                    <h3 class="text-3xl lg:text-4xl xl:text-6xl font-bold leading-tight pb-6 text-[#A4B7C9]" data-key="vm_mission_title">الرسالة</h3>
+                    <p class="text-gray-100 text-xl pt-4 lg:text-3xl lg:text-1xl lg:pt-0" data-key="vm_mission_desc">تقديم تجارب ترفيهية فريدة تجمع بين الإبداع والجودة والأمان لتصنع ذكريات ممتعة لكل زائر.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="records" class="Services mt-36 px-4 relative z-10">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-5xl md:text-6xl xl:text-7xl text-center font-bold leading-tight animate-on-scroll fade-in-up mb-16">
+                    <span class="text-white" data-key="services_title">خدماتنا</span>
+                </h2>
+                <div class="services-grid" id="services-grid">
+                    <div class="mirror-card animate-on-scroll my-10">
+                        <div class="mirror-card-icon">
+                            <svg class="w-6 h-6 text-white/70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.2-3.47a3.75 3.75 0 010-6.25l5.2-3.47a.75.75 0 011.16.63v12.56a.75.75 0 01-1.16.63z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 7.5c.862.862 1.5 2.25 1.5 4.5s-.638 3.638-1.5 4.5"/></svg>
+                        </div>
+                        <div class="mirror-card-body">
+                            <h3 class="text-2xl md:text-3xl font-bold text-white leading-snug mb-4" data-key="service_1_title">تنفيذ مشاريع<br>ترفيهية</h3>
+                            <p class="text-white/50 text-sm leading-relaxed max-w-[220px]" data-key="service_1_desc">تحويل الأفكار إلى مشاريع ترفيهية متكاملة من التخطيط حتى التسليم</p>
+                        </div>
+                        <a href="#contact-us-section" class="service-btn" data-key="service_btn">تواصل معنا</a>
+                    </div>
+                    <div class="mirror-card mirror-card--featured animate-on-scroll my-10 fade-in-up stagger-delay-2">
+                        <div class="mirror-card-icon">
+                            <svg class="w-7 h-7 text-secondary" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.764m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/></svg>
+                        </div>
+                        <div class="mirror-card-body">
+                            <h3 class="text-2xl md:text-4xl font-bold text-white leading-snug mb-5" data-key="service_2_title">تصميم وتصنيع<br>متاهات المرايا</h3>
+                            <p class="text-white/50 text-sm md:text-base leading-relaxed max-w-[260px]" data-key="service_2_desc">تصميم وتصنيع متاهات مرايا مخصصة بأعلى معايير الجودة والإبداع والأمان</p>
+                        </div>
+                        <a href="#contact-us-section" class="service-btn" data-key="service_btn">تواصل معنا</a>
+                    </div>
+                    <div class="mirror-card animate-on-scroll my-10">
+                        <div class="mirror-card-icon">
+                            <svg class="w-6 h-6 text-white/70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.562.562 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.562.562 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>
+                        </div>
+                        <div class="mirror-card-body">
+                            <h3 class="text-2xl md:text-3xl font-bold text-white leading-snug mb-4" data-key="service_3_title">الصيانة<br>والدعم الفني</h3>
+                            <p class="text-white/50 text-sm leading-relaxed max-w-[220px]" data-key="service_3_desc">صيانة دورية ودعم فني متواصل لضمان أفضل أداء وسلامة تامة</p>
+                        </div>
+                        <a href="#contact-us-section" class="service-btn" data-key="service_btn">تواصل معنا</a>
+                    </div>
+                </div>
+                <div class="services-dots" id="services-dots">
+                    <button class="services-dot" data-index="0" aria-label="١"></button>
+                    <button class="services-dot active" data-index="1" aria-label="٢"></button>
+                    <button class="services-dot" data-index="2" aria-label="٣"></button>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section id="contact-us-section" class="Contact-Us mt-36 relative z-10">
+            <h2 class="text-5xl md:text-6xl xl:text-7xl text-center font-bold leading-tight animate-on-scroll fade-in-up">
+                <span class="text-[#A4B7C9]" data-key="contact_title_1">تواصل</span><br>
+                <span class="text-[#A4B7C9]" data-key="contact_title_2">معنا</span>
+            </h2>
+            <p class="text-center text-gray-300 md:text-2xl md:w-1/2 mx-auto mt-4 animate-on-scroll fade-in-up stagger-delay-1" data-key="contact_desc">هل لديك سؤال أو تريد التعاون؟ أرسل لنا رسالة!</p>
+            <div id="contact-alert" class="hidden w-full max-w-2xl mx-auto mt-6 p-4 text-lg text-center rounded-lg animate-on-scroll fade-in-up"></div>
+            <form id="contact-form" class="w-full max-w-2xl mx-auto mt-12 p-4 md:p-0">
+                <div class="space-y-6">
+                    <div class="animate-on-scroll fade-in-up stagger-delay-1">
+                        <label for="contact-name" class="block mb-2 text-lg font-medium text-gray-200" data-key="form_label_name">الاسم</label>
+                        <input type="text" id="contact-name" name="name" required placeholder="Fawaz Al-Ghamdi" class="bg-card border border-gray-700 text-white text-lg rounded-lg focus:ring-secondary focus:border-secondary block w-full p-4">
+                    </div>
+                    <div class="animate-on-scroll fade-in-up stagger-delay-2">
+                        <label for="contact-email" class="block mb-2 text-lg font-medium text-gray-200" data-key="form_label_email">البريد الإلكتروني</label>
+                        <input type="email" id="contact-email" name="email" required placeholder="fawaz@example.com" class="bg-card border border-gray-700 text-white text-lg rounded-lg focus:ring-secondary focus:border-secondary block w-full p-4">
+                    </div>
+                    <div class="animate-on-scroll fade-in-up stagger-delay-2">
+                        <label for="contact-source" class="block mb-2 text-lg font-medium text-gray-200" data-key="form_label_source">كيف سمعت عنا؟</label>
+                        <div class="relative">
+                            <select id="contact-source" name="source" required class="bg-card border border-gray-700 text-white text-lg rounded-lg focus:ring-secondary focus:border-secondary block w-full p-4 appearance-none cursor-pointer">
+                                <option value="" disabled selected data-key="form_source_default">كيف سمعت عنا؟</option>
+                                <option value="event" data-key="form_source_event">ايفنت</option>
+                                <option value="instagram" data-key="form_source_instagram">انستقرام</option>
+                                <option value="twitter" data-key="form_source_twitter">X (تويتر)</option>
+                                <option value="linkedin" data-key="form_source_linkedin">لينكدان</option>
+                                <option value="friend" data-key="form_source_friend">اصدقاء</option>
+                                <option value="other" data-key="form_source_other">اخرى</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                                <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="animate-on-scroll fade-in-up stagger-delay-3">
+                        <label for="contact-message" class="block mb-2 text-lg font-medium text-gray-200" data-key="form_label_message">رسالتك</label>
+                        <textarea id="contact-message" name="message" required rows="6" placeholder="أود معرفة المزيد عن..." class="bg-card border border-gray-700 text-white text-lg rounded-lg focus:ring-secondary focus:border-secondary block w-full p-4"></textarea>
+                    </div>
+                    <div class="text-center animate-on-scroll fade-in-up stagger-delay-3">
+                        <button type="submit" id="contact-submit-btn" style="background: linear-gradient(140deg,#203141 0%, #5be0e5 100%);" class="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-center text-white rounded-lg hover-lift" data-key="form_button_submit">إرسال الرسالة</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- ═══════════ PAGE SCRIPTS ═══════════ -->
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const animationElements = document.querySelectorAll(".animate-on-scroll");
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); obs.unobserve(entry.target); } });
+            }, { threshold: 0.1 });
+            animationElements.forEach(el => observer.observe(el));
+        } else { animationElements.forEach(el => el.classList.add("is-visible")); }
+    });
+    </script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const form = document.getElementById("contact-form");
+        const alertBox = document.getElementById("contact-alert");
+        const submitBtn = document.getElementById("contact-submit-btn");
+        if (!form) return;
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alertBox.classList.add("hidden");
+            const origText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<svg class="animate-spin h-5 w-5 mx-auto" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"/></svg>';
+            emailjs.sendForm("service_r5l2r8s", "template_vlpg2f5", form)
+                .then(() => {
+                    const lang = localStorage.getItem("site-lang") || "ar";
+                    alertBox.textContent = lang === "ar" ? "شكرًا لك! تم إرسال رسالتك بنجاح." : "Thank you! Your message has been sent successfully.";
+                    alertBox.className = "w-full max-w-2xl mx-auto mt-6 p-4 text-lg text-center rounded-lg text-green-300 bg-green-900/50";
+                    form.reset();
+                    if (window.trackEvent) window.trackEvent("contact_form_success");
+                })
+                .catch(() => {
+                    const lang = localStorage.getItem("site-lang") || "ar";
+                    alertBox.textContent = lang === "ar" ? "حدث خطأ أثناء الإرسال. يرجى المحاولة مرة أخرى." : "Something went wrong. Please try again.";
+                    alertBox.className = "w-full max-w-2xl mx-auto mt-6 p-4 text-lg text-center rounded-lg text-red-400 bg-red-900/50";
+                })
+                .finally(() => { submitBtn.disabled = false; submitBtn.innerHTML = origText; });
+        });
+    });
+    </script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const grid = document.getElementById("services-grid");
+        const dots = document.querySelectorAll(".services-dot");
+        if (!grid || !dots.length) return;
+        function updateDots() {
+            if (window.innerWidth >= 768) return;
+            const cards = grid.querySelectorAll(".mirror-card");
+            const scrollCenter = grid.scrollLeft + grid.offsetWidth / 2;
+            let closest = 0, minDist = Infinity;
+            cards.forEach((card, i) => { const d = Math.abs(scrollCenter - (card.offsetLeft - grid.offsetLeft + card.offsetWidth / 2)); if (d < minDist) { minDist = d; closest = i; } });
+            dots.forEach((d, i) => d.classList.toggle("active", i === closest));
+        }
+        let scrollTimer;
+        grid.addEventListener("scroll", () => { clearTimeout(scrollTimer); scrollTimer = setTimeout(updateDots, 60); }, { passive: true });
+        dots.forEach(dot => {
+            dot.addEventListener("click", () => {
+                if (window.innerWidth >= 768) return;
+                const idx = parseInt(dot.dataset.index);
+                const cards = grid.querySelectorAll(".mirror-card");
+                if (cards[idx]) { const offset = cards[idx].offsetLeft - grid.offsetLeft - (grid.offsetWidth - cards[idx].offsetWidth) / 2; grid.scrollTo({ left: offset, behavior: "smooth" }); }
+            });
+        });
+        if (window.innerWidth < 768) {
+            const cards = grid.querySelectorAll(".mirror-card");
+            if (cards[1]) { setTimeout(() => { const offset = cards[1].offsetLeft - grid.offsetLeft - (grid.offsetWidth - cards[1].offsetWidth) / 2; grid.scrollTo({ left: offset, behavior: "instant" }); dots.forEach((d, i) => d.classList.toggle("active", i === 1)); }, 50); }
+        }
+    });
+    </script>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+
+    <footer class="backdrop-blur-sm border-t border-primary/20 mt-20">
+        <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+            <div class="flex flex-col items-center gap-6">
+                <div class="flex justify-center items-center space-x-6">
+                    <a href="https://www.instagram.com/mirrorzone.online" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-secondary transition-colors" aria-label="Instagram"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                    <a href="https://wa.me/966545446161" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-secondary transition-colors" aria-label="WhatsApp"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                    <a href="tel:+966545446161" class="text-gray-400 hover:text-secondary transition-colors" aria-label="Phone"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+                    <a href="mailto:info@mirrorzone.online" class="text-gray-400 hover:text-secondary transition-colors" aria-label="Email"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════ GLOBAL SCRIPTS (Theme + Translation) ═══════════ -->
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const animationElements = document.querySelectorAll(".animate-on-scroll");
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver((entries, obs) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); obs.unobserve(entry.target); } }); }, { threshold: 0.1 });
+            animationElements.forEach(el => observer.observe(el));
+        } else { animationElements.forEach(el => el.classList.add("is-visible")); }
+
+        const navbar = document.getElementById('main-navbar');
+        const menuButton = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('navbar-default');
+        const themeToggle = document.getElementById('theme-toggle');
+        const langToggle = document.getElementById('lang-toggle');
+
+        const translations = {
+            ar: { nav_home:'الرئيسية', nav_highlights:'المميزات', nav_records:'الخدمات', nav_team:'من نحن', nav_contact:'تواصل معنا', hero_title_1:'مرحبًا بكم في', hero_title_2:'Mirror Zone', hero_desc:'<span class="font-bold">"Mirror Zone"</span> شركة متخصصة في تصميم وتصنيع ألعاب متاهة المرايا التي تجمع بين المتعة، التحدي، والتجربة البصرية الفريدة.', hero_button:'التواصل', story_title_1:'مرايا تعكس', story_title_2:'الإثارة والمرح', about_title:'من نحن', about_text_1:'<span class="font-bold text-[#A4B7C9]">Mirror Zone</span> شركة متخصصة في تصميم وتصنيع ألعاب متاهة المرايا التي تجمع بين المتعة، التحدي، والتجربة البصرية الفريدة.', about_card_title_1:'تجربة بصرية فريدة', about_text_2:'نحوّل المساحات العادية إلى مغامرات مليئة بالانعكاسات والخدع البصرية والمسارات المتشابكة التي تمنح الزوار تجربة استثنائية لا تُنسى. متاهات المرايا التي نصنعها مصممة بعناية لتوفر تجربة ترفيهية آمنة وممتعة تناسب جميع الأعمار.', about_card_title_2:'شراكات متنوعة', about_text_3:'نعمل مع المراكز الترفيهية، المولات، مدن الألعاب، والفعاليات المختلفة لإنشاء تجارب ترفيهية مميزة تجذب الزوار وتمنحهم لحظات من المرح والتحدي.', vm_title_1:'الرؤية والرسالة', vm_vision_title:'الرؤية', vm_vision_desc:'أن نكون من الشركات الرائدة في ابتكار وتصنيع تجارب ترفيهية مبتكرة في مجال متاهات المرايا.', vm_mission_title:'الرسالة', vm_mission_desc:'تقديم تجارب ترفيهية فريدة تجمع بين الإبداع والجودة والأمان لتصنع ذكريات ممتعة لكل زائر.', services_title:'خدماتنا', service_1_title:'تنفيذ مشاريع<br>ترفيهية', service_1_desc:'تحويل الأفكار إلى مشاريع ترفيهية متكاملة من التخطيط حتى التسليم', service_2_title:'تصميم وتصنيع<br>متاهات المرايا', service_2_desc:'تصميم وتصنيع متاهات مرايا مخصصة بأعلى معايير الجودة والإبداع والأمان', service_3_title:'الصيانة<br>والدعم الفني', service_3_desc:'صيانة دورية ودعم فني متواصل لضمان أفضل أداء وسلامة تامة', service_btn:'تواصل معنا', contact_title_1:'تواصل', contact_title_2:'معنا', contact_desc:'هل لديك سؤال أو تريد التعاون؟ أرسل لنا رسالة!', contact_success:'شكرًا لك! تم إرسال رسالتك بنجاح.', form_label_name:'الاسم', form_label_email:'البريد الإلكتروني', form_label_source:'كيف سمعت عنا؟', form_label_message:'رسالتك', form_button_submit:'إرسال الرسالة', form_source_default:'كيف سمعت عنا؟', form_source_event:'ايفنت', form_source_instagram:'انستقرام', form_source_twitter:'X (تويتر)', form_source_linkedin:'لينكدان', form_source_friend:'اصدقاء', form_source_other:'اخرى', footer_about:'عن الشركة', footer_team:'من نحن', footer_contact:'تواصل معنا', footer_copyright:'© 2025 Mirror Zone. جميع الحقوق محفوظة.', footer_credit:'صُنع بواسطة <a href="https://www.linkedin.com/in/fayez-khalid-al-shwayya" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">Fayez Al-Shwayya</a>' },
+            en: { nav_home:'Home', nav_highlights:'Highlights', nav_records:'Services', nav_team:'About Us', nav_contact:'Contact', hero_title_1:'Welcome to', hero_title_2:'Mirror Zone', hero_desc:'<span class="font-bold">"Mirror Zone"</span> is a company specializing in designing and manufacturing mirror maze games that combine fun, challenge, and a unique visual experience.', hero_button:'Contact Us', story_title_1:'Mirrors that reflect', story_title_2:'Excitement & Fun', about_title:'About Us', about_text_1:'<span class="font-bold text-[#A4B7C9]">Mirror Zone</span> is a company specializing in designing and manufacturing mirror maze games that combine fun, challenge, and a unique visual experience.', about_card_title_1:'Unique Visual Experience', about_text_2:'We transform ordinary spaces into adventures filled with reflections, visual illusions, and intertwining paths that give visitors an unforgettable experience. Our mirror mazes are carefully designed to provide a safe and enjoyable entertainment experience for all ages.', about_card_title_2:'Diverse Partnerships', about_text_3:'We work with entertainment centers, malls, amusement parks, and various events to create distinctive entertainment experiences that attract visitors and give them moments of fun and challenge.', vm_title_1:'Vision & Mission', vm_vision_title:'Vision', vm_vision_desc:'To be a leading company in innovating and manufacturing creative entertainment experiences in the field of mirror mazes.', vm_mission_title:'Mission', vm_mission_desc:'Delivering unique entertainment experiences that combine creativity, quality, and safety to create memorable moments for every visitor.', services_title:'Our Services', service_1_title:'Entertainment<br>Project Execution', service_1_desc:'Turning ideas into complete entertainment projects from planning to delivery', service_2_title:'Mirror Maze<br>Design & Manufacturing', service_2_desc:'Custom mirror maze design and manufacturing with the highest standards of quality, creativity, and safety', service_3_title:'Maintenance &<br>Technical Support', service_3_desc:'Regular maintenance and continuous technical support to ensure optimal performance and complete safety', service_btn:'Contact Us', contact_title_1:'Get in', contact_title_2:'Touch', contact_desc:'Have a question or want to collaborate? Send us a message!', contact_success:'Thank you! Your message has been sent successfully.', form_label_name:'Name', form_label_email:'Email', form_label_source:'How did you hear about us?', form_label_message:'Your Message', form_button_submit:'Send Message', form_source_default:'How did you hear about us?', form_source_event:'Event', form_source_instagram:'Instagram', form_source_twitter:'X (Twitter)', form_source_linkedin:'LinkedIn', form_source_friend:'Friends', form_source_other:'Other', footer_about:'About', footer_team:'Team', footer_contact:'Contact', footer_copyright:'© 2025 Mirror Zone. All Rights Reserved.', footer_credit:'Made by <a href="https://www.linkedin.com/in/fayez-khalid-al-shwayya" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">Fayez Al-Shwayya</a>' }
+        };
+
+        let currentLang = 'ar';
+        function setLanguage(lang) {
+            currentLang = lang;
+            const t = translations[lang];
+            if (!t) return;
+            document.querySelectorAll('[data-key]').forEach(el => { const key = el.getAttribute('data-key'); if (t[key] !== undefined) el.innerHTML = t[key]; });
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            if (langToggle) langToggle.textContent = lang === 'ar' ? 'EN' : 'AR';
+            updateThemeButtonText();
+            try { localStorage.setItem('site-lang', lang); } catch (e) {}
+        }
+        function updateThemeButtonText() {
+            if (!themeToggle) return;
+            const isLight = document.documentElement.classList.contains('light-mode');
+            themeToggle.textContent = currentLang === 'ar' ? (isLight ? '🌙 داكن' : '☀ فاتح') : (isLight ? '🌙 Dark' : '☀ Light');
+        }
+        const applyTheme = (mode) => { document.documentElement.classList.toggle('light-mode', mode === 'light'); updateThemeButtonText(); toggleNavbarBackground(); };
+        const closeMenu = () => { menu.classList.add('hidden'); menuButton.setAttribute('aria-expanded', 'false'); };
+        menuButton.addEventListener('click', () => { menu.classList.toggle('hidden'); menuButton.setAttribute('aria-expanded', menu.classList.contains('hidden') ? 'false' : 'true'); });
+        menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+        const toggleNavbarBackground = () => { if (window.scrollY > 50 || !menu.classList.contains('hidden')) { navbar.classList.add('navbar-scrolled'); } else { navbar.classList.remove('navbar-scrolled'); } };
+        if (themeToggle) { themeToggle.addEventListener('click', () => { const next = document.documentElement.classList.contains('light-mode') ? 'dark' : 'light'; applyTheme(next); try { localStorage.setItem('theme-mode', next); } catch(e){} }); }
+        if (langToggle) { langToggle.addEventListener('click', () => setLanguage(currentLang === 'ar' ? 'en' : 'ar')); }
+        try { applyTheme(localStorage.getItem('theme-mode') || 'light'); } catch(e) { applyTheme('light'); }
+        try { setLanguage(localStorage.getItem('site-lang') || 'ar'); } catch(e) { setLanguage('ar'); }
+        toggleNavbarBackground();
+        window.addEventListener('scroll', toggleNavbarBackground);
+        menuButton.addEventListener('click', toggleNavbarBackground);
+    });
+    </script>
+
+</div>
+</body>
+</html>

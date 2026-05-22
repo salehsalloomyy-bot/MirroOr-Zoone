@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="ar" dir="rtl">
+<head>
+    <title>تابعنا | Mirror Zone</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="تابعنا على وسائل التواصل الاجتماعي - Mirror Zone">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="author" content="Mirror Zone">
+    <meta name="theme-color" content="#5BE0E5">
+    <link rel="icon" type="image/svg+xml" href="imgs/logo.svg">
+    <script>
+        (function () {
+            try {
+                var savedTheme = localStorage.getItem('theme-mode');
+                if (savedTheme !== 'dark') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch (e) {
+                document.documentElement.classList.add('light-mode');
+            }
+        })();
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root { 
+            color-scheme: dark; 
+        }
+
+        html.light-mode { 
+            color-scheme: light; 
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #0a0e27;
+            color: #ffffff;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        html.light-mode body {
+            background: linear-gradient(180deg, #F4F9F6 0%, #eef7fb 50%, #f5fbff 100%);
+            color: #0f172a;
+        }
+
+        .container {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .top-right-glare {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: min(92vw, 880px);
+            height: min(92vw, 880px);
+            pointer-events: none;
+            z-index: 0;
+            background: radial-gradient(circle at 100% 0%, rgba(91, 224, 229, 0.52) 0%, rgba(91, 224, 229, 0.26) 34%, rgba(91, 224, 229, 0.12) 52%, rgba(91, 224, 229, 0) 74%);
+            filter: blur(10px);
+        }
+
+        .bottom-left-glare {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: min(92vw, 1180px);
+            height: min(92vw, 1180px);
+            pointer-events: none;
+            z-index: 0;
+            background: radial-gradient(circle at 0% 100%, rgba(91, 224, 229, 0.52) 0%, rgba(91, 224, 229, 0.26) 34%, rgba(91, 224, 229, 0.12) 52%, rgba(91, 224, 229, 0) 74%);
+            filter: blur(8px);
+        }
+
+        html.light-mode .top-right-glare {
+            background: linear-gradient(270deg, rgba(91,224,229,0.30) 0%, rgba(91,224,229,0.18) 24%, rgba(91,224,229,0.08) 48%, rgba(91,224,229,0) 78%), linear-gradient(195deg, rgba(164,183,201,0.18) 0%, rgba(164,183,201,0.08) 36%, rgba(164,183,201,0) 72%);
+            opacity: 0.72;
+            filter: blur(22px);
+        }
+
+        html.light-mode .bottom-left-glare {
+            background: linear-gradient(90deg, rgba(91,224,229,0.18) 0%, rgba(91,224,229,0.11) 30%, rgba(91,224,229,0.05) 52%, rgba(91,224,229,0) 80%), linear-gradient(345deg, rgba(164,183,201,0.10) 0%, rgba(164,183,201,0.05) 40%, rgba(164,183,201,0) 74%);
+            opacity: 0.56;
+            filter: blur(24px);
+        }
+
+        .content {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 2rem;
+            margin: 0;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        .social-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            border: 2px solid rgba(91, 224, 229, 0.3);
+            border-radius: 20px;
+            background: linear-gradient(140deg, rgba(32, 49, 65, 0.15) 0%, rgba(91, 224, 229, 0.05) 100%);
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            cursor: pointer;
+            min-height: 140px;
+        }
+
+        .social-link:hover {
+            border-color: rgba(91, 224, 229, 0.8);
+            background: linear-gradient(140deg, rgba(32, 49, 65, 0.3) 0%, rgba(91, 224, 229, 0.15) 100%);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(91, 224, 229, 0.15);
+        }
+
+        .social-icon {
+            width: 100px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(91, 224, 229, 0.1);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .social-icon img {
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+        }
+
+        .social-link:hover .social-icon {
+            background: linear-gradient(140deg, rgba(91, 224, 229, 0.3) 0%, rgba(139, 82, 252, 0.3) 100%);
+            transform: scale(1.15);
+        }
+
+        /* Instagram */
+        a[href*="instagram.com"] .social-icon {
+            background: rgba(228, 64, 95, 0.1);
+        }
+        a[href*="instagram.com"]:hover .social-icon {
+            background: linear-gradient(140deg, rgba(228, 64, 95, 0.3) 0%, rgba(228, 64, 95, 0.2) 100%);
+        }
+
+        /* TikTok */
+        a[href*="tiktok.com"] .social-icon {
+            background: rgba(0, 0, 0, 0.3);
+        }
+        a[href*="tiktok.com"]:hover .social-icon {
+            background: linear-gradient(135deg, rgba(37, 244, 238, 0.3) 0%, rgba(238, 29, 82, 0.3) 100%);
+            box-shadow: 0 0 20px rgba(25, 244, 238, 0.3), 0 0 20px rgba(238, 29, 82, 0.3);
+        }
+
+        /* Snapchat */
+        a[href*="snapchat.com"] .social-icon {
+            background: rgba(255, 252, 0, 0.1);
+        }
+        a[href*="snapchat.com"]:hover .social-icon {
+            background: linear-gradient(140deg, rgba(255, 252, 0, 0.3) 0%, rgba(255, 252, 0, 0.2) 100%);
+        }
+
+        /* WhatsApp */
+        a[href*="wa.me"] .social-icon {
+            background: rgba(37, 211, 102, 0.1);
+        }
+        a[href*="wa.me"]:hover .social-icon {
+            background: linear-gradient(140deg, rgba(37, 211, 102, 0.3) 0%, rgba(37, 211, 102, 0.2) 100%);
+        }
+
+        /* Telegram */
+        a[href*="t.me"] .social-icon {
+            background: rgba(0, 136, 204, 0.1);
+        }
+        a[href*="t.me"]:hover .social-icon {
+            background: linear-gradient(140deg, rgba(0, 136, 204, 0.3) 0%, rgba(0, 136, 204, 0.2) 100%);
+        }
+
+        /* Email */
+        a[href*="mailto:"] .social-icon {
+            background: rgba(234, 67, 53, 0.1);
+        }
+        a[href*="mailto:"]:hover .social-icon {
+            background: linear-gradient(140deg, rgba(234, 67, 53, 0.3) 0%, rgba(234, 67, 53, 0.2) 100%);
+        }
+
+        /* Light Mode */
+        html.light-mode .social-link {
+            border-color: rgba(15, 23, 42, 0.2);
+            background: linear-gradient(140deg, rgba(255, 255, 255, 0.5) 0%, rgba(225, 247, 249, 0.3) 100%);
+        }
+
+        html.light-mode .social-link:hover {
+            border-color: rgba(91, 224, 229, 0.6);
+            background: linear-gradient(140deg, rgba(225, 247, 249, 0.6) 0%, rgba(91, 224, 229, 0.2) 100%);
+        }
+
+        html.light-mode .social-icon {
+            background: rgba(91, 224, 229, 0.15);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .social-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.5rem;
+            }
+
+            .social-link {
+                padding: 1.2rem;
+                min-height: 130px;
+            }
+
+            .social-icon {
+                width: 80px;
+                height: 80px;
+            }
+
+            .social-icon img {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .social-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .social-link {
+                padding: 1rem;
+                min-height: 120px;
+            }
+
+            .social-icon {
+                width: 70px;
+                height: 70px;
+            }
+
+            .social-icon img {
+                width: 45px;
+                height: 45px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-right-glare" aria-hidden="true"></div>
+    <div class="bottom-left-glare" aria-hidden="true"></div>
+
+    <div class="container">
+        <div class="content">
+            <div class="social-grid">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <div class="social-icon">
+                        <img src="imgs/instagram.png" alt="Instagram">
+                    </div>
+                </a>
+
+                <!-- Snapchat -->
+                <a href="https://www.snapchat.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <div class="social-icon">
+                        <img src="imgs/snapchat.png" alt="Snapchat">
+                    </div>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <div class="social-icon">
+                        <img src="imgs/tiktok.png" alt="TikTok">
+                    </div>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <div class="social-icon">
+                        <img src="imgs/whatsapp.png" alt="WhatsApp">
+                    </div>
+                </a>
+
+                <!-- Telegram -->
+                <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <div class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="60" height="60">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.02-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.07.02-.32-.12-.48-.13-.17-.33-.11-.47-.07l-.03.01c-.3.08-5.09 3.22-7.2 4.59-.21.15-.4.22-.57.21-.19-.02-.56-.11-.86-.2-.34-.09-1.08-.21-1.02-.71.03-.36.41-.71 1.12-.99 4.35-1.89 5.23-2.27 5.79-2.38.26-.05.53-.01.78.06.32.1.57.3.73.52.1.14.17.33.2.53z" fill="#0088cc"/>
+                        </svg>
+                    </div>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:info@mirrorzone.online" class="social-link">
+                    <div class="social-icon">
+                        <img src="imgs/GMAIL.PNG" alt="Gmail">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Theme Toggle
+        const themeToggle = () => {
+            const html = document.documentElement;
+            const isDark = !html.classList.contains('light-mode');
+            if (isDark) {
+                html.classList.add('light-mode');
+                localStorage.setItem('theme-mode', 'light');
+            } else {
+                html.classList.remove('light-mode');
+                localStorage.setItem('theme-mode', 'dark');
+            }
+        };
+
+        // Keyboard shortcut to toggle theme (Shift + D)
+        document.addEventListener('keydown', (e) => {
+            if (e.shiftKey && e.key === 'D') {
+                themeToggle();
+            }
+        });
+    </script>
+</body>
+</html>
